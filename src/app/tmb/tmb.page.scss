@@ -1,0 +1,91 @@
+.container {
+  padding: 15px;
+  background-color: #FBFFEF; 
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.descricao {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.form-box {
+  background: #ffffff;
+  border: 1px solid #789F84;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.toggle-sexo {
+  margin-bottom: 15px;
+  background-color: #A2C49F;
+  border-radius: 7%;
+}
+
+.input-row {
+  display: flex;
+  flex-direction: column;  
+  margin-bottom: 15px;
+}
+
+.input-row label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.input-field {
+  display: flex;            
+  align-items: center;
+  gap: 8px;
+}
+
+.input-field ion-input {
+  width: 120px;             
+  height: 35px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: #fff;
+}
+
+.input-field span {
+  color: #555;
+  font-size: 14px;
+}
+
+.calc-btn {
+  --background: #789F84;
+  --color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.result-box {
+  border: 1px solid #7D7D7D;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.result-box p {
+  margin: 5px 0;
+}
+
+.voltar {
+  --background: #D9D9D9;   
+  --color: #ADADAD;       
+  --border-radius: 8px;  
+  width: 250px;
+  display: block;        
+  margin: 0 auto; 
+}
+

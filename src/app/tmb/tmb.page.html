@@ -1,0 +1,75 @@
+<ion-buttons slot="start" style="background-color: #FBFFEF;">
+  <ion-back-button defaultHref="/home" style="background-color: #FBFFEF;"></ion-back-button>
+</ion-buttons>
+
+<ion-content [fullscreen]="true">
+
+  <div class="top-image">
+    <img style="box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" src="assets\imagem\tmb.png" />
+  </div>
+
+  <div class="container">
+
+    <h1 class="title">Calculadora de TMB</h1>
+
+    <p class="descricao">
+      A Taxa Metabólica Basal (TMB) representa a quantidade mínima de energia que o corpo necessita para manter as
+      funções vitais em repouso, como respiração, circulação e controle da temperatura corporal.
+      <br><br>
+      Com o cálculo da TMB, você entende quantas calorias seu corpo gasta diariamente apenas para se manter vivo, sem
+      considerar atividades físicas extras. Esse cálculo é essencial para quem deseja manter, perder ou ganhar peso.
+      <br><br>
+      Coloque os seus dados na calculadora e descubra sua TMB:
+    </p>
+
+    <div class="form-box">
+
+      <label>Sexo</label>
+      <div class="toggle-sexo">
+        <ion-segment [(ngModel)]="sexo" mode="ios">
+          <ion-segment-button value="mulher">
+            <ion-label>Mulher</ion-label>
+          </ion-segment-button>
+          <ion-segment-button value="homem">
+            <ion-label>Homem</ion-label>
+          </ion-segment-button>
+        </ion-segment>
+      </div>
+      <br>
+
+      <div class="input-row">
+        <label>Idade</label>
+        <div class="input-field">
+          <ion-input [(ngModel)]="idade" type="number" placeholder="  Ex: 30"></ion-input>
+          <span>anos</span>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label>Peso</label>
+        <div class="input-field">
+          <ion-input [(ngModel)]="peso" type="number" placeholder="  Ex: 65"></ion-input>
+          <span>kg</span>
+        </div>
+      </div>
+
+      <ion-button expand="block" class="calc-btn" (click)="calcular()">CALCULAR</ion-button>
+    </div>
+    <br>
+    <ion-text *ngIf="resultado">
+      <div class="result-box">
+        <p style="color: #ADADAD"><strong>RESULTADO</strong></p>
+        <br>
+        <p style="text-align: center;">Seu TMB é de
+
+          {{resultado}}
+
+          calorias por dia.</p>
+        <br>
+        <ion-button class="voltar" (click)="resetar()">Calcular Novamente</ion-button>
+      </div>
+    </ion-text>
+
+  </div>
+
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "FitMetrics",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

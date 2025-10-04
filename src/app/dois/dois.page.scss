@@ -1,0 +1,33 @@
+.calculos-content {
+  --background: #FBFFEF; 
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80%; 
+  text-align: center;
+}
+
+.logo {
+  width: 17vh;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #52796f;
+  margin-bottom: 25px;
+}
+
+.custom-btn {
+  --background: #789F84;   
+  --color: #ffffff;      
+  --border-radius: 20px;   
+  width: 200px;
+  margin: 8px 0;
+}

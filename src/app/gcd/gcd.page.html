@@ -1,0 +1,102 @@
+<ion-buttons slot="start" style="background-color: #FBFFEF;">
+  <ion-back-button defaultHref="/home" style="background-color: #FBFFEF;"></ion-back-button>
+</ion-buttons>
+
+<ion-content [fullscreen]="true">
+
+  <div class="top-image">
+    <img style="box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" src="assets\imagem\gcd.png" />
+  </div>
+
+  <div class="container">
+
+    <h1 class="title">Calculadora de GCD</h1>
+
+    <p class="descricao">
+      O Gasto Calórico Diário (GCD) mostra a quantidade total de calorias que você consome ao longo do dia, somando a
+      TMB com as atividades físicas e rotinas diárias, como estudar, trabalhar ou treinar. <br><br>
+      Ao conhecer o seu GCD, você consegue ajustar a alimentação de acordo com o seu objetivo: reduzir gordura, aumentar
+      massa muscular ou apenas manter o peso de forma saudável. <br><br>
+      Coloque os seus dados na calculadora e calcule o seu GCD: </p>
+
+    <div class="form-box">
+
+      <label>Sexo</label>
+      <div class="toggle-sexo">
+        <ion-segment [(ngModel)]="sexo" mode="ios">
+          <ion-segment-button value="mulher">
+            <ion-label>Mulher</ion-label>
+          </ion-segment-button>
+          <ion-segment-button value="homem">
+            <ion-label>Homem</ion-label>
+          </ion-segment-button>
+        </ion-segment>
+      </div>
+      <br>
+
+      <div class="input-row">
+        <label>Idade</label>
+        <div class="input-field">
+          <ion-input [(ngModel)]="idade" type="number" placeholder="  Ex: 30"></ion-input>
+          <span>anos</span>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label>Peso</label>
+        <div class="input-field">
+          <ion-input [(ngModel)]="peso" type="number" placeholder="  Ex: 65"></ion-input>
+          <span>kg</span>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label>Atividade Física</label>
+        <ion-select [(ngModel)]="atividadeFisica" placeholder="Selecione (nenhuma atividade)">
+          <ion-select-option value="1.55">Leve (1-2x por semana)</ion-select-option>
+          <ion-select-option value="1.84">Moderado (3-5x por semana)</ion-select-option>
+          <ion-select-option value="2.2">Intenso (6-7x por semana)</ion-select-option>
+        </ion-select>
+      </div>
+
+      <ion-button expand="block" class="calc-btn" (click)="calcular()">CALCULAR</ion-button>
+    </div>
+    <br>
+    <ion-text *ngIf="resultado">
+      <div class="result-box">
+        <p style="color: #ADADAD"><strong>RESULTADO</strong></p>
+        <br>
+        <p style="text-align: center;">Seu GCD é de
+
+          {{resultado}}
+
+          Kcal.</p>
+        <br>
+        <ion-button class="voltar" (click)="resetar()">Calcular Novamente</ion-button>
+      </div>
+      <br>
+    <div class="result-box">
+      <ion-grid style="text-align: center;">
+        <ion-row>
+          <ion-col>
+            <h4>Ajudando com Seu Objetivo</h4>
+          </ion-col>
+        </ion-row><br>
+        <ion-row>
+          <ion-col class="objetivo">Emagrecer</ion-col>
+          <ion-col>Consuma menos que o GCD.</ion-col>
+        </ion-row><br>
+        <ion-row>
+          <ion-col class="objetivo">Manter</ion-col>
+          <ion-col>Consuma algo próximo ao GCD.</ion-col>
+        </ion-row><br>
+        <ion-row>
+          <ion-col class="objetivo">Ganhar</ion-col>
+          <ion-col>Consuma acima do GCD.</ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+    </ion-text>
+  </div>
+
+</ion-content>
